@@ -19,6 +19,8 @@ Deployed across **2 Availability Zones** for a highly-available network foundati
 ---
 
 ## Architecture
+<img width="2720" height="2600" alt="three_tier_aws_architecture" src="https://github.com/user-attachments/assets/74839f7f-3064-4149-8b32-ffb930dab031" />
+
 `![Architecture](three_tier_aws_architecture.png)`
 
 
