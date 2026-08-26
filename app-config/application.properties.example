@@ -1,0 +1,17 @@
+# src/main/resources/application.properties
+# Rename to application.properties and fill in real values — never commit real credentials.
+
+spring.datasource.url=jdbc:mysql://<YOUR_RDS_ENDPOINT>:3306/UserDB
+spring.datasource.username=<YOUR_DB_USERNAME>
+spring.datasource.password=<YOUR_DB_PASSWORD>
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+server.port=8080
+
+# Notes:
+# - <YOUR_RDS_ENDPOINT> looks like: three-tier-db.xxxxxxxxxx.us-east-1.rds.amazonaws.com
+# - Original NotHarshhaa repo's pom.xml was missing an explicit mysql-connector-java
+#   version — pin it to 8.0.33 in pom.xml if you hit a dependency resolution error
