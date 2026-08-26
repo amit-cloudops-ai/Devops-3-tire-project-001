@@ -19,6 +19,9 @@ Deployed across **2 Availability Zones** for a highly-available network foundati
 ---
 
 ## Architecture
+`![Architecture](three_tier_aws_architecture.png)`
+
+
 
 ```
                                    Internet
