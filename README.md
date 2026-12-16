@@ -169,4 +169,4 @@ Building this manually — no Terraform, no scripts, every subnet and security g
 
 ---
 
-*Built by [Amit P M](https://github.com/Amitpm8)*
+*Built by [Amit P M](https://github.com/amit-cloudops-ai)*
